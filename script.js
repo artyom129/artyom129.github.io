@@ -12,6 +12,9 @@ const T = {
     m2: "Фоновые задачи с повторами",
     m3: "Многоарендный бэкенд для SaaS",
     m4: "Флаги функций и постепенные релизы",
+    m5: "Сверка данных запись за записью, CLI на Rust",
+    m6: "Сопоставляет банковские платежи со счетами, ядро на C",
+    role: "Full-stack разработчик",
     procTitle: "Как идёт проект",
     p1t: "Вы описываете задачу",
     p1d: "Хватит трёх строк: что делает система, что ломается и к какому сроку",
@@ -42,7 +45,7 @@ const T = {
     tag6: "суммы не сходятся · отправлено человеку",
     getTitle: "Что идёт вместе с кодом",
     g1t: "Тесты в каждом проекте",
-    g1d: "783 тестов в проектах на этой странице, все открыты на GitHub",
+    g1d: "{tests} тестов в проектах на этой странице, все открыты на GitHub",
     g2t: "Сбои продуманы заранее",
     g2d: "Повторы, продолжение с упавшего шага и защиту от дублей закладываю ещё до запуска",
     g3t: "Документация для передачи",
@@ -61,10 +64,9 @@ const T = {
     s4t: "Автоматизация данных и документов",
     s4d: "Проверка выгрузок CSV и JSON, разбор PDF-счетов, сбор ошибок из логов в инциденты",
     skip: "К проектам",
-    navWork: "Проекты", navAbout: "Обо мне", navContact: "Связаться",
+    navWork: "Проекты", navAbout: "Обо мне",
     status: "Беру заказы на full-stack и бэкенд",
     ctaWork: "Смотреть проекты",
-    logCaption: "Сценарии из демо-данных проектов ниже",
     workTitle: "Проекты",
     workNote: "Число тестов взято из последнего запуска каждого проекта",
     sbLive: "Работает в продакшене",
@@ -90,7 +92,6 @@ const T = {
     aboutTitle: "Обо мне",
     about1: "Я full-stack разработчик. Чаще всего связываю системы между собой: форму с CRM, выгрузки с базой данных, мобильное приложение с сервером. Бэкенд в основном на Python, а узкие места написаны на Rust и C.",
     about2: "Больше всего внимания уделяю тому, что будет, когда что-то сломается: сервис не ответил, файл пришёл не целиком, два клиента нажали «Записаться» в одну секунду. От этого зависит, можно ли бизнесу положиться на систему.",
-    contactTitle: "Связаться",
     contactText: "Нужен бэкенд, интеграция или автоматизация, которая не ломается от первого сбоя? Напишите мне.",
     top: "Наверх",
     language: "Язык"
@@ -107,6 +108,9 @@ const T = {
     m2: "Қайталаулары бар фондық тапсырмалар",
     m3: "SaaS үшін көп тенантты бэкенд",
     m4: "Функция жалаулары және біртіндеп шығарылымдар",
+    m5: "Деректерді жазба бойынша салыстыру, Rust-тағы CLI",
+    m6: "Банк төлемдерін шоттармен сәйкестендіреді, өзегі C тілінде",
+    role: "Full-stack әзірлеуші",
     procTitle: "Жоба қалай өтеді",
     p1t: "Сіз тапсырманы сипаттайсыз",
     p1d: "Үш жол жеткілікті: жүйе не істейді, не бұзылады және қандай мерзімге",
@@ -137,7 +141,7 @@ const T = {
     tag6: "сомалар сәйкес емес · адамға жіберілді",
     getTitle: "Кодпен бірге не келеді",
     g1t: "Әр жобада тесттер",
-    g1d: "Осы беттегі жобаларда 783 тест бар, бәрі GitHub-та ашық",
+    g1d: "Осы беттегі жобаларда {tests} тест бар, бәрі GitHub-та ашық",
     g2t: "Ақаулар алдын ала ойластырылған",
     g2d: "Қайталау, құлаған қадамнан жалғастыру және қайталанудан қорғау іске қосқанға дейін жасалады",
     g3t: "Тапсыруға дайын құжаттама",
@@ -156,10 +160,9 @@ const T = {
     s4t: "Деректер мен құжаттарды автоматтандыру",
     s4d: "CSV және JSON қабылдау тексерумен, PDF шоттарды талдау, логтарды инциденттерге жинау",
     skip: "Жобаларға",
-    navWork: "Жобалар", navAbout: "Мен туралы", navContact: "Байланыс",
+    navWork: "Жобалар", navAbout: "Мен туралы",
     status: "Full-stack және бэкенд жұмысына тапсырыс қабылдаймын",
     ctaWork: "Жобаларды көру",
-    logCaption: "Төмендегі жобалардың демо деректеріндегі сценарийлер",
     workTitle: "Жобалар",
     workNote: "Тест саны әр жобаның соңғы іске қосылуынан алынған",
     sbLive: "Өндірісте жұмыс істейді",
@@ -185,7 +188,6 @@ const T = {
     aboutTitle: "Мен туралы",
     about1: "Мен full-stack әзірлеушімін. Жұмысымның көбі жүйелер арасында: форма мен CRM, экспорттар қалтасы мен дерекқор, мобильді қосымша мен ережелерді ұстайтын сервер. Бэкенд негізінен Python-да, ал жылдамдықты талап ететін бөліктер Rust және C-да жазылған.",
     about2: "Көп күшімді бірдеңе бұзылған жағдайларға жұмсаймын: провайдер жауап бермейді, файл толық көшірілмей келеді, екі клиент бір секундта «жазылу» батырмасын басады. Бизнес жүйеге сене ала ма, соған байланысты.",
-    contactTitle: "Байланыс",
     contactText: "Бірдеңе бұзылғанда да жұмыс істей беретін бэкенд, интеграция немесе автоматтандыру керек пе? Маған жазыңыз.",
     top: "Жоғары",
     language: "Тіл"
@@ -202,6 +204,9 @@ const T = {
     m2: "Tareas en segundo plano con reintentos",
     m3: "Backend SaaS multiinquilino",
     m4: "Feature flags y despliegues graduales",
+    m5: "Conciliación de datos registro por registro, una CLI en Rust",
+    m6: "Empareja pagos bancarios con facturas, núcleo en C",
+    role: "Desarrollador full-stack",
     procTitle: "Cómo va un proyecto",
     p1t: "Describes la tarea",
     p1d: "Bastan tres líneas: qué hace el sistema, qué falla y para cuándo",
@@ -232,7 +237,7 @@ const T = {
     tag6: "los totales no cuadran · enviado a una persona",
     getTitle: "Lo que viene con el código",
     g1t: "Tests en cada proyecto",
-    g1d: "783 tests en los proyectos de esta página, todos abiertos en GitHub",
+    g1d: "{tests} tests en los proyectos de esta página, todos abiertos en GitHub",
     g2t: "Fallos previstos de antemano",
     g2d: "Reintentos, reanudación desde el paso fallido y protección contra duplicados se diseñan antes del lanzamiento",
     g3t: "Documentación lista para entregar",
@@ -251,11 +256,10 @@ const T = {
     s4t: "Automatización de datos y documentos",
     s4d: "Entrada de CSV y JSON con validación, extracción de facturas PDF, logs agrupados en incidentes",
     skip: "Ir a los proyectos",
-    navWork: "Proyectos", navAbout: "Sobre mí", navContact: "Contacto",
+    navWork: "Proyectos", navAbout: "Sobre mí",
     language: "Idioma",
     status: "Disponible para trabajos full-stack y de backend",
     ctaWork: "Ver proyectos",
-    logCaption: "Escenarios de los datos de demostración de los proyectos de abajo",
     workTitle: "Proyectos",
     workNote: "Número de tests de la última ejecución de cada proyecto",
     sbLive: "En producción",
@@ -281,7 +285,6 @@ const T = {
     aboutTitle: "Sobre mí",
     about1: "Soy desarrollador full-stack. Casi todo mi trabajo está entre sistemas: un formulario y un CRM, una carpeta de exportaciones y una base de datos, una app móvil y el servidor que pone las reglas. El backend es sobre todo Python, y las partes críticas de rendimiento están en Rust y C.",
     about2: "Me importa lo que pasa cuando algo falla. Un proveedor no responde, un archivo llega a medio copiar, dos clientes pulsan «reservar» en el mismo segundo. De eso depende que un negocio pueda confiar en el software.",
-    contactTitle: "Contacto",
     contactText: "¿Necesitas un backend, una integración o una automatización que siga funcionando cuando algo falla? Escríbeme.",
     top: "Volver arriba"
   },
@@ -297,6 +300,9 @@ const T = {
     m2: "Tâches en arrière-plan avec reprises",
     m3: "Backend SaaS multi-locataire",
     m4: "Feature flags et déploiements progressifs",
+    m5: "Rapprochement des données enregistrement par enregistrement, une CLI en Rust",
+    m6: "Rapproche les paiements bancaires des factures, cœur en C",
+    role: "Développeur full-stack",
     procTitle: "Le déroulé d'un projet",
     p1t: "Vous décrivez la tâche",
     p1d: "Trois lignes suffisent : ce que fait le système, ce qui échoue et l'échéance",
@@ -327,7 +333,7 @@ const T = {
     tag6: "totaux incohérents · envoyé à une personne",
     getTitle: "Ce qui vient avec le code",
     g1t: "Des tests dans chaque projet",
-    g1d: "783 tests dans les projets de cette page, tous ouverts sur GitHub",
+    g1d: "{tests} tests dans les projets de cette page, tous ouverts sur GitHub",
     g2t: "Des pannes prévues à l'avance",
     g2d: "Nouvelles tentatives, reprise à l'étape en échec et protection contre les doublons sont conçues avant le lancement",
     g3t: "Une documentation transmissible",
@@ -346,11 +352,10 @@ const T = {
     s4t: "Automatisation des données et documents",
     s4d: "Import CSV et JSON avec contrôles, extraction de factures PDF, logs regroupés en incidents",
     skip: "Aller aux projets",
-    navWork: "Projets", navAbout: "À propos", navContact: "Contact",
+    navWork: "Projets", navAbout: "À propos",
     language: "Langue",
     status: "Disponible pour du full-stack et du backend",
     ctaWork: "Voir les projets",
-    logCaption: "Scénarios tirés des données de démo des projets ci-dessous",
     workTitle: "Projets",
     workNote: "Nombre de tests du dernier passage de chaque projet",
     sbLive: "En production",
@@ -376,7 +381,6 @@ const T = {
     aboutTitle: "À propos",
     about1: "Je suis développeur full-stack. L'essentiel de mon travail se situe entre les systèmes : un formulaire et un CRM, un dossier d'exports et une base de données, une application mobile et le serveur qui fixe les règles. Le backend est surtout en Python, et les parties critiques pour la performance sont en Rust et en C.",
     about2: "Ce qui compte pour moi, c'est ce qui se passe quand quelque chose casse. Un fournisseur ne répond pas, un fichier arrive à moitié copié, deux clients cliquent sur « réserver » à la même seconde. C'est là que se joue la confiance d'une entreprise dans son logiciel.",
-    contactTitle: "Contact",
     contactText: "Besoin d'un backend, d'une intégration ou d'une automatisation qui continue de fonctionner quand quelque chose casse ? Écrivez-moi.",
     top: "Haut de page"
   },
@@ -392,6 +396,9 @@ const T = {
     m2: "Hintergrund-Jobs mit Wiederholungen",
     m3: "Mandantenfähiges SaaS-Backend",
     m4: "Feature-Flags und schrittweise Rollouts",
+    m5: "Datenabgleich Datensatz für Datensatz, ein CLI in Rust",
+    m6: "Ordnet Bankzahlungen den Rechnungen zu, Kern in C",
+    role: "Full-Stack-Entwickler",
     procTitle: "So läuft ein Projekt",
     p1t: "Sie beschreiben die Aufgabe",
     p1d: "Drei Zeilen genügen: was das System tut, was schiefgeht und bis wann",
@@ -422,7 +429,7 @@ const T = {
     tag6: "Summen stimmen nicht · an einen Menschen gesendet",
     getTitle: "Was zum Code dazugehört",
     g1t: "Tests in jedem Projekt",
-    g1d: "783 Tests in den Projekten auf dieser Seite, alle offen auf GitHub",
+    g1d: "{tests} Tests in den Projekten auf dieser Seite, alle offen auf GitHub",
     g2t: "Ausfälle vorab durchdacht",
     g2d: "Wiederholungen, Fortsetzung ab dem fehlgeschlagenen Schritt und Schutz vor Duplikaten werden vor dem Start entworfen",
     g3t: "Dokumentation zum Übergeben",
@@ -441,11 +448,10 @@ const T = {
     s4t: "Daten- und Dokumentautomatisierung",
     s4d: "CSV- und JSON-Import mit Prüfungen, Rechnungsdaten aus PDF, Logs zu Vorfällen zusammengefasst",
     skip: "Zu den Projekten",
-    navWork: "Projekte", navAbout: "Über mich", navContact: "Kontakt",
+    navWork: "Projekte", navAbout: "Über mich",
     language: "Sprache",
     status: "Offen für Full-Stack- und Backend-Projekte",
     ctaWork: "Projekte ansehen",
-    logCaption: "Szenarien aus den Demodaten der Projekte unten",
     workTitle: "Projekte",
     workNote: "Testzahlen aus dem letzten Lauf jedes Projekts",
     sbLive: "In Produktion",
@@ -471,7 +477,6 @@ const T = {
     aboutTitle: "Über mich",
     about1: "Ich bin Full-Stack-Entwickler. Der Großteil meiner Arbeit liegt zwischen Systemen: ein Formular und ein CRM, ein Ordner mit Exporten und eine Datenbank, eine mobile App und der Server, der die Regeln festlegt. Das Backend ist überwiegend Python, und die performance-kritischen Teile sind in Rust und C geschrieben.",
     about2: "Mir ist wichtig, was passiert, wenn etwas ausfällt. Ein Anbieter antwortet nicht, eine Datei kommt halb kopiert an, zwei Kunden drücken in derselben Sekunde auf „Buchen“. Davon hängt ab, ob sich ein Unternehmen auf die Software verlassen kann.",
-    contactTitle: "Kontakt",
     contactText: "Brauchst du ein Backend, eine Integration oder eine Automatisierung, die weiterläuft, wenn etwas ausfällt? Schreib mir.",
     top: "Nach oben"
   },
@@ -487,6 +492,9 @@ const T = {
     m2: "Tarefas em segundo plano com novas tentativas",
     m3: "Backend SaaS multi-inquilino",
     m4: "Feature flags e lançamentos graduais",
+    m5: "Conciliação de dados registro a registro, uma CLI em Rust",
+    m6: "Associa pagamentos bancários às faturas, núcleo em C",
+    role: "Desenvolvedor full-stack",
     procTitle: "Como um projeto acontece",
     p1t: "Você descreve a tarefa",
     p1d: "Três linhas bastam: o que o sistema faz, o que falha e o prazo",
@@ -517,7 +525,7 @@ const T = {
     tag6: "totais não batem · enviado para uma pessoa",
     getTitle: "O que vem junto com o código",
     g1t: "Testes em cada projeto",
-    g1d: "783 testes nos projetos desta página, todos abertos no GitHub",
+    g1d: "{tests} testes nos projetos desta página, todos abertos no GitHub",
     g2t: "Falhas pensadas com antecedência",
     g2d: "Novas tentativas, retomada da etapa que falhou e proteção contra duplicatas são projetadas antes do lançamento",
     g3t: "Documentação pronta para entregar",
@@ -536,11 +544,10 @@ const T = {
     s4t: "Automação de dados e documentos",
     s4d: "Entrada de CSV e JSON com validação, extração de faturas em PDF, logs agrupados em incidentes",
     skip: "Ir para os projetos",
-    navWork: "Projetos", navAbout: "Sobre mim", navContact: "Contato",
+    navWork: "Projetos", navAbout: "Sobre mim",
     language: "Idioma",
     status: "Disponível para trabalhos full-stack e de backend",
     ctaWork: "Ver projetos",
-    logCaption: "Cenários dos dados de demonstração dos projetos abaixo",
     workTitle: "Projetos",
     workNote: "Número de testes da última execução de cada projeto",
     sbLive: "Em produção",
@@ -566,7 +573,6 @@ const T = {
     aboutTitle: "Sobre mim",
     about1: "Sou desenvolvedor full-stack. A maior parte do meu trabalho fica entre sistemas: um formulário e um CRM, uma pasta de exportações e um banco de dados, um app móvel e o servidor que define as regras. O backend é majoritariamente Python, e as partes críticas de desempenho são em Rust e C.",
     about2: "Me importa o que acontece quando algo quebra. Um fornecedor não responde, um arquivo chega copiado pela metade, dois clientes clicam em “agendar” no mesmo segundo. É disso que depende a confiança de um negócio no software.",
-    contactTitle: "Contato",
     contactText: "Precisa de um backend, uma integração ou uma automação que continue funcionando quando algo quebra? Fale comigo.",
     top: "Voltar ao topo"
   },
@@ -582,6 +588,9 @@ const T = {
     m2: "Job in background con tentativi ripetuti",
     m3: "Backend SaaS multi-tenant",
     m4: "Feature flag e rilasci graduali",
+    m5: "Riconciliazione dei dati record per record, una CLI in Rust",
+    m6: "Abbina i pagamenti bancari alle fatture, core in C",
+    role: "Sviluppatore full-stack",
     procTitle: "Come procede un progetto",
     p1t: "Descrivi il compito",
     p1d: "Bastano tre righe: cosa fa il sistema, cosa non funziona e la scadenza",
@@ -612,7 +621,7 @@ const T = {
     tag6: "i totali non tornano · inviato a una persona",
     getTitle: "Cosa arriva insieme al codice",
     g1t: "Test in ogni progetto",
-    g1d: "783 test nei progetti di questa pagina, tutti aperti su GitHub",
+    g1d: "{tests} test nei progetti di questa pagina, tutti aperti su GitHub",
     g2t: "Guasti previsti in anticipo",
     g2d: "Nuovi tentativi, ripresa dal passo fallito e protezione dai duplicati vengono progettati prima del lancio",
     g3t: "Documentazione pronta da consegnare",
@@ -631,11 +640,10 @@ const T = {
     s4t: "Automazione di dati e documenti",
     s4d: "Import CSV e JSON con controlli, estrazione di fatture PDF, log raggruppati in incidenti",
     skip: "Vai ai progetti",
-    navWork: "Progetti", navAbout: "Chi sono", navContact: "Contatti",
+    navWork: "Progetti", navAbout: "Chi sono",
     language: "Lingua",
     status: "Disponibile per lavori full-stack e backend",
     ctaWork: "Vedi i progetti",
-    logCaption: "Scenari dai dati demo dei progetti qui sotto",
     workTitle: "Progetti",
     workNote: "Numero di test dall'ultima esecuzione di ogni progetto",
     sbLive: "In produzione",
@@ -661,7 +669,6 @@ const T = {
     aboutTitle: "Chi sono",
     about1: "Sono uno sviluppatore full-stack. Gran parte del mio lavoro sta tra i sistemi: un modulo e un CRM, una cartella di export e un database, un'app mobile e il server che detta le regole. Il backend è soprattutto Python, e le parti critiche per le prestazioni sono in Rust e C.",
     about2: "Mi interessa cosa succede quando qualcosa si rompe. Un provider non risponde, un file arriva copiato a metà, due clienti premono «prenota» nello stesso secondo. Da questo dipende se un'azienda può fidarsi del software.",
-    contactTitle: "Contatti",
     contactText: "Ti serve un backend, un'integrazione o un'automazione che continui a funzionare quando qualcosa si rompe? Scrivimi.",
     top: "Torna su"
   },
@@ -677,6 +684,9 @@ const T = {
     m2: "带重试的后台任务",
     m3: "多租户 SaaS 后端",
     m4: "功能开关与渐进式发布",
+    m5: "逐条记录的数据核对，Rust 编写的命令行工具",
+    m6: "将银行付款与发票匹配，C 语言内核",
+    role: "全栈开发者",
     procTitle: "项目如何进行",
     p1t: "你描述任务",
     p1d: "三行就够：系统做什么、哪里出问题、什么时候要",
@@ -707,7 +717,7 @@ const T = {
     tag6: "金额对不上 · 已转人工",
     getTitle: "随代码一起交付的内容",
     g1t: "每个项目都有测试",
-    g1d: "本页项目共 783 个测试，全部在 GitHub 上公开",
+    g1d: "本页项目共 {tests} 个测试，全部在 GitHub 上公开",
     g2t: "故障提前考虑",
     g2d: "重试、从失败步骤继续和防重复在上线前就设计好",
     g3t: "可以直接交接的文档",
@@ -726,11 +736,10 @@ const T = {
     s4t: "数据与文档自动化",
     s4d: "带校验的 CSV 与 JSON 导入、PDF 发票提取、日志归并为事件",
     skip: "跳到项目",
-    navWork: "项目", navAbout: "关于我", navContact: "联系",
+    navWork: "项目", navAbout: "关于我",
     language: "语言",
     status: "可承接全栈与后端工作",
     ctaWork: "查看项目",
-    logCaption: "来自下方项目演示数据的场景",
     workTitle: "项目",
     workNote: "测试数量来自每个项目最近一次运行",
     sbLive: "已上线",
@@ -756,7 +765,6 @@ const T = {
     aboutTitle: "关于我",
     about1: "我是全栈开发者。我的大部分工作位于系统之间：表单和 CRM、导出文件夹和数据库、移动应用和制定规则的服务器。后端主要是 Python，对性能要求高的部分用 Rust 和 C 编写。",
     about2: "我在意出问题时会发生什么。服务商没有响应，文件只复制了一半，两位客户在同一秒点击“预约”。企业能否依赖软件取决于这些情况。",
-    contactTitle: "联系",
     contactText: "需要一个在出问题时依然能工作的后端、集成或自动化吗？给我写信。",
     top: "回到顶部"
   },
@@ -772,6 +780,9 @@ const T = {
     m2: "リトライ付きのバックグラウンドジョブ",
     m3: "マルチテナント SaaS バックエンド",
     m4: "フィーチャーフラグと段階的リリース",
+    m5: "レコード単位のデータ照合、Rust 製 CLI",
+    m6: "銀行入金を請求書と突き合わせる、C のコア",
+    role: "フルスタック開発者",
     procTitle: "プロジェクトの流れ",
     p1t: "課題を伝えてください",
     p1d: "3 行で十分です。システムが何をするか、何が起きているか、期限",
@@ -802,7 +813,7 @@ const T = {
     tag6: "合計が合わない · 担当者に回付",
     getTitle: "コードと一緒に届くもの",
     g1t: "すべてのプロジェクトにテスト",
-    g1d: "このページのプロジェクトで合計 783 件のテスト。すべて GitHub で公開",
+    g1d: "このページのプロジェクトで合計 {tests} 件のテスト。すべて GitHub で公開",
     g2t: "障害は事前に設計",
     g2d: "リトライ、失敗したステップからの再開、重複防止は公開前に設計します",
     g3t: "引き継げるドキュメント",
@@ -821,11 +832,10 @@ const T = {
     s4t: "データと書類の自動化",
     s4d: "チェック付きの CSV・JSON 取り込み、PDF 請求書の読み取り、ログをインシデントに集約",
     skip: "プロジェクトへ移動",
-    navWork: "プロジェクト", navAbout: "自己紹介", navContact: "連絡先",
+    navWork: "プロジェクト", navAbout: "自己紹介",
     language: "言語",
     status: "フルスタック・バックエンドの案件を受けています",
     ctaWork: "プロジェクトを見る",
-    logCaption: "下のプロジェクトのデモデータから取ったシナリオ",
     workTitle: "プロジェクト",
     workNote: "テスト数は各プロジェクトの直近の実行結果",
     sbLive: "本番稼働中",
@@ -851,7 +861,6 @@ const T = {
     aboutTitle: "自己紹介",
     about1: "フルスタックの開発者です。仕事の大半はシステムとシステムの間にあります。フォームと CRM、エクスポートのフォルダとデータベース、モバイルアプリとルールを持つサーバー。バックエンドは主に Python で、性能が必要な部分は Rust と C で書いています。",
     about2: "大事にしているのは、何かが壊れたときに何が起きるかです。プロバイダーが応答しない、ファイルが途中までしかコピーされていない、二人のお客様が同じ秒に「予約」を押す。ビジネスがソフトウェアを信頼できるかはそこで決まる。",
-    contactTitle: "連絡先",
     contactText: "何かが壊れても動き続けるバックエンド、連携、自動化が必要ですか。ご連絡ください。",
     top: "ページの先頭へ"
   },
@@ -867,6 +876,9 @@ const T = {
     m2: "مهام خلفية مع إعادة المحاولة",
     m3: "خادم SaaS متعدد المستأجرين",
     m4: "أعلام الميزات والإطلاق التدريجي",
+    m5: "مطابقة البيانات سجلًا بسجل، أداة سطر أوامر بلغة Rust",
+    m6: "يطابق المدفوعات البنكية مع الفواتير، نواة بلغة C",
+    role: "مطوّر full-stack",
     procTitle: "كيف يسير المشروع",
     p1t: "تصف المهمة",
     p1d: "ثلاثة أسطر تكفي: ماذا يفعل النظام وما الذي يتعطل وما الموعد",
@@ -897,7 +909,7 @@ const T = {
     tag6: "المبالغ غير متطابقة · أُرسل إلى شخص",
     getTitle: "ما يأتي مع الشيفرة",
     g1t: "اختبارات في كل مشروع",
-    g1d: "783 اختبارًا في مشاريع هذه الصفحة، كلها مفتوحة على GitHub",
+    g1d: "{tests} اختبارًا في مشاريع هذه الصفحة، كلها مفتوحة على GitHub",
     g2t: "الأعطال محسوبة مسبقًا",
     g2d: "إعادة المحاولة والاستئناف من الخطوة الفاشلة والحماية من التكرار تُصمَّم قبل الإطلاق",
     g3t: "توثيق جاهز للتسليم",
@@ -916,11 +928,10 @@ const T = {
     s4t: "أتمتة البيانات والمستندات",
     s4d: "استيراد CSV وJSON مع التحقق، واستخراج فواتير PDF، وتجميع السجلات في حوادث",
     skip: "انتقل إلى المشاريع",
-    navWork: "المشاريع", navAbout: "نبذة عني", navContact: "تواصل",
+    navWork: "المشاريع", navAbout: "نبذة عني",
     language: "اللغة",
     status: "متاح لمشاريع full-stack والواجهات الخلفية",
     ctaWork: "عرض المشاريع",
-    logCaption: "سيناريوهات من بيانات العرض التجريبي للمشاريع أدناه",
     workTitle: "المشاريع",
     workNote: "عدد الاختبارات من آخر تشغيل لكل مشروع",
     sbLive: "يعمل في الإنتاج",
@@ -946,22 +957,31 @@ const T = {
     aboutTitle: "نبذة عني",
     about1: "أنا مطوّر full-stack. معظم عملي يقع بين الأنظمة: نموذج وCRM، ومجلد ملفات مصدّرة وقاعدة بيانات، وتطبيق جوال والخادم الذي يضع القواعد. الخلفية معظمها بلغة Python، والأجزاء الحساسة للأداء مكتوبة بلغة Rust وC.",
     about2: "يهمني ما يحدث عندما يتعطل شيء. مزوّد لا يستجيب، ملف يصل منسوخًا إلى نصفه، عميلان يضغطان «احجز» في الثانية نفسها. على هذا تتوقف ثقة الشركة بالبرنامج.",
-    contactTitle: "تواصل",
     contactText: "تحتاج إلى واجهة خلفية أو تكامل أو أتمتة تستمر في العمل عندما يتعطل شيء؟ راسلني.",
     top: "العودة إلى الأعلى"
   }
 };
 
+// The totals are counted from the cards themselves, so a new project never leaves the numbers behind.
+const totals = {
+  tests: [...document.querySelectorAll("main .pass")].reduce((sum, el) => sum + (parseInt(el.textContent, 10) || 0), 0),
+  projects: new Set([...document.querySelectorAll(".featured .btn.ghost, .grid .card, .minis a")].map(a => a.href)).size
+};
+document.querySelectorAll("[data-count]").forEach(el => { if (totals[el.dataset.count]) el.textContent = totals[el.dataset.count]; });
+const fill = text => text.replace(/\{(\w+)\}/g, (all, key) => (key in totals ? String(totals[key]) : all));
+
 const nodes = [...document.querySelectorAll("[data-i18n]")];
-const english = new Map(nodes.map(node => [node, node.textContent]));
+const english = new Map(nodes.map(node => [node, node.dataset.i18n === "g1d" ? node.textContent.replace(/\d+/, "{tests}") : node.textContent]));
 const picker = document.getElementById("lang");
 const supported = ["en", ...Object.keys(T)];
+const ownerName = document.title.split(" · ")[0];
 
 function setLanguage(lang) {
   const dict = T[lang];
   nodes.forEach(node => {
-    node.textContent = (dict && dict[node.dataset.i18n]) || english.get(node);
+    node.textContent = fill((dict && dict[node.dataset.i18n]) || english.get(node));
   });
+  document.title = ownerName + " · " + ((dict && dict.role) || "Full-stack developer");
   const mail = document.querySelector("[data-mail]");
   if (mail) {
     const subject = (dict && dict.mailSubject) || "Project estimate";
@@ -971,19 +991,27 @@ function setLanguage(lang) {
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   if (picker) picker.value = lang;
-  try { localStorage.setItem("lang", lang); } catch (_) { /* private mode */ }
+  document.dispatchEvent(new CustomEvent("langchange"));
 }
 
+// A language picked by hand is remembered; otherwise the first browser language the site speaks wins.
 function initialLanguage() {
   try {
     const saved = localStorage.getItem("lang");
     if (supported.includes(saved)) return saved;
   } catch (_) { /* private mode */ }
-  const browser = (navigator.language || "en").slice(0, 2).toLowerCase();
-  return supported.includes(browser) ? browser : "en";
+  const wanted = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"];
+  for (const tag of wanted) {
+    const code = String(tag).slice(0, 2).toLowerCase();
+    if (supported.includes(code)) return code;
+  }
+  return "en";
 }
 
-if (picker) picker.addEventListener("change", () => setLanguage(picker.value));
+if (picker) picker.addEventListener("change", () => {
+  setLanguage(picker.value);
+  try { localStorage.setItem("lang", picker.value); } catch (_) { /* private mode */ }
+});
 setLanguage(initialLanguage());
 
 const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

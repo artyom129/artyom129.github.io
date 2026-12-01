@@ -50,10 +50,11 @@ body, .featured, .contact, .foot {
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 400 16px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
+a, button, summary, select { touch-action: manipulation; }
 h1, h2, h3, p, figure, ol, ul, dl, dd { margin: 0; }
 h1, h2, h3 { font-weight: 500; }
 .mono { font-family: var(--mono); }
@@ -80,6 +81,7 @@ section[id] { scroll-margin-top: 64px; }
 .nav a:hover { background: rgba(238, 240, 245, 0.08); color: var(--fg); }
 .lang select { appearance: none; height: 36px; padding: 0 30px 0 12px; border: 1px solid var(--hair-2); border-radius: 6px; background: rgba(8, 10, 20, 0.6) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23aab1c5' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 10px center; color: var(--fg-2); font: 500 14px/1 var(--sans); cursor: pointer; transition: border-color .15s var(--ease), color .15s var(--ease); }
 .lang select:hover { color: var(--fg); border-color: var(--fg-3); }
+.lang option { background: var(--night-2); color: var(--fg); }
 [dir="rtl"] .lang select { padding: 0 12px 0 30px; background-position: left 10px center; }
 
 /* buttons: the accent one presses like a key */
@@ -96,6 +98,10 @@ section[id] { scroll-margin-top: 64px; }
 /* hero: the whole first screen is the city */
 .hero { position: relative; display: flex; flex-direction: column; height: 100vh; height: 100svh; min-height: 720px; max-height: 1080px; overflow: hidden; }
 .sky { position: absolute; inset: 0; }
+/* a soft shade on the text side, so the lead never sits on lit windows */
+.sky::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: linear-gradient(90deg, rgba(8, 10, 20, 0.72) 0%, rgba(8, 10, 20, 0.5) 32%, rgba(8, 10, 20, 0) 58%); }
+[dir="rtl"] .sky::after { background: linear-gradient(270deg, rgba(8, 10, 20, 0.72) 0%, rgba(8, 10, 20, 0.5) 32%, rgba(8, 10, 20, 0) 58%); }
+[dir="rtl"] #city { transform: scaleX(-1); }
 #city, #dawn { display: block; width: 100%; height: 100%; image-rendering: crisp-edges; image-rendering: pixelated; }
 .hero-inner { position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-top: 64px; }
 .status { display: inline-flex; align-items: center; gap: 10px; font: 400 13px/1.4 var(--mono); color: var(--fg-2); }
@@ -107,7 +113,7 @@ section[id] { scroll-margin-top: 64px; }
 .facts-bar { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr); border-top: 1px solid var(--hair-2); }
 .fact { display: flex; align-items: baseline; gap: 12px; min-width: 0; padding: 16px 0 20px; text-decoration: none; }
 .fact + .fact { padding-inline-start: 28px; border-inline-start: 1px solid var(--hair); }
-.fact b { font: 600 44px/1 var(--display); letter-spacing: 0.02em; transition: color .15s var(--ease); }
+.fact b { font: 600 44px/1 var(--display); letter-spacing: 0.02em; font-variant-numeric: tabular-nums; transition: color .15s var(--ease); }
 .fact span { color: var(--fg-2); font-size: 14px; line-height: 1.4; }
 a.fact:hover b { color: var(--amber); }
 
@@ -159,7 +165,7 @@ h2 { font: 600 clamp(44px, 5.6vw, 80px)/0.9 var(--display); letter-spacing: 0.01
 .slots .booked { background: var(--raised); border: 1px solid var(--hair-2); }
 .slots .free { color: var(--fg-3); border: 1px dashed var(--hair-2); }
 .slots .race .booked { border-color: color-mix(in srgb, var(--ok) 55%, transparent); box-shadow: inset 2px 0 0 var(--ok); }
-.refused { grid-column: 2; display: flex; align-items: center; gap: 4px; padding: 4px 0 4px 12px; }
+.refused { grid-column: 2; display: flex; align-items: center; gap: 4px; padding-block: 4px; padding-inline: 12px 0; }
 .refused i { width: 6px; height: 6px; background: var(--bad); opacity: .8; transition: background-color .3s var(--ease), opacity .3s var(--ease); }
 .refused em { margin-inline-start: 8px; font: normal 400 12px/1 var(--mono); color: var(--bad); transition: opacity .3s var(--ease); }
 .day.wait .refused i { background: var(--fg-3); opacity: .35; }
@@ -244,6 +250,7 @@ h2 { font: 600 clamp(44px, 5.6vw, 80px)/0.9 var(--display); letter-spacing: 0.01
   .hero h1 { font-size: clamp(56px, 17vw, 84px); }
   .lead { font-size: 17px; }
   .tag { display: none; }
+  .sky::after, [dir="rtl"] .sky::after { background: linear-gradient(180deg, rgba(8, 10, 20, 0.55) 0%, rgba(8, 10, 20, 0.4) 55%, rgba(8, 10, 20, 0) 75%); }
   .facts-bar { grid-template-columns: minmax(0, 1fr); }
   .fact { padding: 12px 0; }
   .fact + .fact { padding-inline-start: 0; border-inline-start: 0; border-top: 1px solid var(--hair); }

@@ -161,6 +161,9 @@
     const tags = opts.tags || [];
     const active = [];
     let S = 4, W = 0, H = 0, A = 0, sky, layers = [], stars = [], clouds = [], moon = null, anchors = [];
+    let hostTop = 0;
+    const sizes = new Map();
+    const measure = tag => { const s = [tag.offsetWidth, tag.offsetHeight]; sizes.set(tag, s); return s; };
     let visible = false, looping = false, lastTick = 0, lastScroll = -1, lastFlip = 0, shoot = null, nextShoot = 5, step = 0, timer = 0;
 
     function build() {
@@ -172,6 +175,7 @@
       H = Math.ceil(cssH / S);
       canvas.width = W;
       canvas.height = H;
+      hostTop = host.getBoundingClientRect().top + window.scrollY;
       A = H - Math.ceil((opts.ground ? opts.ground() : 0) / S) - 2;
       const rand = rng(opts.seed);
       const ground = theme.layers[2].body;
@@ -254,9 +258,13 @@
       anchors.sort((a, b) => a.cx - b.cx);
     }
 
+    // Sizes are measured when a note is shown, not on every frame.
     function place(tag, a, off) {
-      const x = a.flip ? (a.cx - 5) * S - 6 - tag.offsetWidth : (a.cx + 6) * S + 6;
-      const y = (a.top + off) * S + S / 2 - tag.offsetHeight / 2;
+      const [tw, th] = sizes.get(tag) || measure(tag);
+      let x = a.flip ? (a.cx - 5) * S - 6 - tw : (a.cx + 6) * S + 6;
+      // Right-to-left pages show the city mirrored, so the text side stays clear; the notes follow their windows.
+      if (opts.mirror && document.documentElement.dir === "rtl") x = host.clientWidth - x - tw;
+      const y = (a.top + off) * S + S / 2 - th / 2;
       tag.style.setProperty("--x", Math.round(x) + "px");
       tag.style.setProperty("--y", Math.round(y) + "px");
     }
@@ -266,6 +274,7 @@
       const tag = tags[step % tags.length];
       const anchor = anchors[step % anchors.length];
       if (active.length >= 2) active.shift().tag.classList.remove("on");
+      measure(tag);
       place(tag, anchor, 0);
       tag.classList.add("on");
       active.push(Object.assign({ tag, since: performance.now() / 1000 }, anchor));
@@ -293,7 +302,7 @@
     function frame(now) {
       if (!W) return;
       const t = now / 1000;
-      const scroll = opts.parallax ? clamp(-host.getBoundingClientRect().top, 0, host.clientHeight) / S : 0;
+      const scroll = opts.parallax ? clamp(window.scrollY - hostTop, 0, H * S) / S : 0;
       const skyOff = Math.round(scroll * 0.2);
       g.fillStyle = theme.sky[0][1];
       g.fillRect(0, 0, W, H);
@@ -389,6 +398,9 @@
       resizeTimer = setTimeout(() => { builtW = host.clientWidth; builtH = host.clientHeight; build(); startTags(); frame(performance.now()); }, builtW ? 160 : 0);
     }).observe(host);
 
+    // A new language changes the width of every note.
+    document.addEventListener("langchange", () => { sizes.clear(); if (W) frame(performance.now()); });
+
     new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
       if (visible && !still && !looping) { looping = true; requestAnimationFrame(loop); }
@@ -401,6 +413,7 @@
     createScene(city, NIGHT, {
       seed: 20261,
       parallax: true,
+      mirror: true,
       ground: () => (facts ? facts.offsetHeight : 0),
       tags: [...document.querySelectorAll(".sky .tag")]
     });
