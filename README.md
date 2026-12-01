@@ -10,13 +10,22 @@ One static page in eleven languages: English, Russian, Kazakh, Spanish, French, 
 | --- | --- |
 | `index.html` | The page, English text inline |
 | `style.css` | Ink palette, IBM Plex Sans and Mono, dark and light themes |
-| `script.js` | Translations, language picker, scroll reveals, the SlotBridge refusal animation |
+| `script.js` | Translations, language picker, scroll reveals, totals counted from the cards |
 | `scene.js` | The pixel city: night behind the hero, sunrise behind the contact block |
 | `assets/work/*.webp` | Screenshots taken from each project's `docs/screenshots`, with an 800px copy for smaller screens |
 | `og.png` | Link preview, 1200×630, taken from the hero |
 | `404.html` | Page for links that lead nowhere |
 
 ## Changes
+
+<details open>
+<summary><b>v28</b></summary>
+
+- SlotBridge is a tile like the other projects, no separate block and no "in production" label
+- test counts in the small tiles are green again and keep the text size
+- test counts read correctly in Arabic
+
+</details>
 
 <details>
 <summary><b>v27</b></summary>
